@@ -1,4 +1,0 @@
-psutil
-customtkinter
-Pillow
-pystray
